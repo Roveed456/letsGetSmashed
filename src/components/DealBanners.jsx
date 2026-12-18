@@ -56,7 +56,7 @@ function Banner({ banner }) {
       </p>
 
       <p className="relative font-rowdies text-[22px] text-white lg:text-[28px]">{banner.price}</p>
-      <h3 className={`relative mt-4 max-w-[367px] font-rowdies uppercase leading-[1.05] text-white ${banner.titleSize}`}>
+      <h3 className={`relative mt-4 max-w-91.75 font-rowdies uppercase leading-[1.05] text-white ${banner.titleSize}`}>
         {banner.title}
       </h3>
 
